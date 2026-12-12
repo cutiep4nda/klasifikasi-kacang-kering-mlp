@@ -21,13 +21,41 @@ This project uses the [UCI Dry Bean Dataset](https://archive.ics.uci.edu/dataset
   - Outlier analysis
   - Feature correlation analysis
   - Feature distribution analysis by class
-- [ ] Data preprocessing
-- [ ] Model development and training
-- [ ] Model evaluation
-- [ ] Feature importance and explainability
+- [x] Data preprocessing
+  - Feature and target separation
+  - Stratified train-validation-test split (70:15:15)
+  - Feature standardization using StandardScaler
+- [x] MLP model development and training
+  - Comparison of three network architectures
+  - Learning rate experiments (0.001 and 0.01)
+  - L2 regularization experiments
+  - Stratified 5-Fold Cross-Validation
+  - Final model training
+- [x] Model evaluation
+  - Validation and test set evaluation
+  - Accuracy and Macro-F1
+  - Classification report
+  - Confusion matrix
+  - Training time analysis
+- [ ] Feature importance and explainability (SHAP or LIME)
+- [ ] Decision Tree baseline and model comparison
 
 ## Development Environment
 
 - **Editor:** Visual Studio Code
 - **Language:** Python
 - **Environment:** Python virtual environment (`.venv`)
+
+## Create a Virtual Environment
+
+Windows :
+
+```
+python -m venv .venv
+```
+
+Linux :
+
+```
+python3 -m venv .venv
+```
