@@ -1,0 +1,50 @@
+Dimensi: (13611, 17) | fitur numerik: 16 | kelas: 7
+
+Missing value total: 0
+
+Tipe non-numerik di fitur: []
+
+Nilai <= 0 pada fitur: 0
+
+Baris duplikat (kemunculan ke-2 dst): 68
+
+Kelas pada baris duplikat:
+Class
+HOROZ    136
+
+Kelompok fitur identik dengan label BERBEDA: 0
+
+Distribusi kelas (%):
+Class
+DERMASON    26.05
+SIRA        19.37
+SEKER       14.89
+HOROZ       14.17
+CALI        11.98
+BARBUNYA     9.71
+BOMBAY       3.84
+
+Pasangan fitur |r| > 0.95 (redundan):
+  Area ~ Perimeter: 0.967
+  Area ~ MinorAxisLength: 0.952
+  Area ~ ConvexArea: 1.0
+  Area ~ EquivDiameter: 0.985
+  Perimeter ~ MajorAxisLength: 0.977
+  Perimeter ~ ConvexArea: 0.968
+  Perimeter ~ EquivDiameter: 0.991
+  MajorAxisLength ~ EquivDiameter: 0.962
+  MinorAxisLength ~ ConvexArea: 0.951
+  AspectRatio ~ Compactness: 0.988
+  AspectRatio ~ ShapeFactor3: 0.979
+  Eccentricity ~ Compactness: 0.97
+  Eccentricity ~ ShapeFactor3: 0.981
+  ConvexArea ~ EquivDiameter: 0.985
+  Compactness ~ ShapeFactor3: 0.999
+
+[Tanpa hapus duplikat] baris val identik dgn train: 13, test identik dgn train: 18
+
+Duplikat dihapus SEBELUM split: 13611 -> 13543 baris
+
+Ukuran split: train 9480, val 2031, test 2032
+
+[Setelah persiapan] val identik dgn train: 0, test identik dgn train: 0
