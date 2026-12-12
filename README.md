@@ -10,8 +10,7 @@ This project uses the [UCI Dry Bean Dataset](https://archive.ics.uci.edu/dataset
 
 ```text
 .
-├── kode.ipynb    # Project implementation
-└── .venv/        # Python virtual environment
+└── kode.ipynb    # Project implementation
 ```
 
 ## Current Progress
